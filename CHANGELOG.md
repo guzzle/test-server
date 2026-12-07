@@ -1,6 +1,6 @@
 # Change Log
 
-## 0.8.0 - Upcoming
+## 0.8.0 - 2026-12-07
 
 - Added `Server::enqueueRawBytes()` to queue verbatim-byte responses that bypass Node's HTTP handling
 
