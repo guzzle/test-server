@@ -1,5 +1,9 @@
 # Change Log
 
+## 0.8.0 - Upcoming
+
+- Added `Server::enqueueRawBytes()` to queue verbatim-byte responses that bypass Node's HTTP handling
+
 ## 0.7.0 - 2026-07-16
 
 - Require `guzzlehttp/guzzle` ^7.13.3 and `guzzlehttp/psr7` ^2.12.4
