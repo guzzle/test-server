@@ -23,7 +23,7 @@ The server requires Node.js `^20.19 || ^22.13 || >=24` available as `node`.
 |---------|--------------|--------------|
 | 2.0     | Experimental | >=8.0,<8.7   |
 | 1.1     | Latest       | >=7.4,<8.7   |
-| 0.7     | Maintenance  | >=7.2.5,<8.7 |
+| 0.8     | Maintenance  | >=7.2.5,<8.7 |
 
 ## Quick Start
 
